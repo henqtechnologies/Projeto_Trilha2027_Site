@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trilha2027.com.br/sitemap.xml
